@@ -1,0 +1,6 @@
+{
+  "name": "TecSoluções · Gestão de Jornada e Descansos",
+  "description": "Aplicativo PWA para calcular automaticamente o horário de saída, limite máximo, intervalo intrajornada, interjornada de 11h e DSR de 35h.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
